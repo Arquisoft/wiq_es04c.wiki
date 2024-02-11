@@ -8,7 +8,7 @@ Yago
 Zohaib 
 Santiago
 
-Primeramente hemos decidido el tipo de lenguaje que ibamos autilizar en el proyecto, al final, nos hemos decidido usar React en el Front-End y SpringBoot con Java en el Back-End.
+Primeramente hemos decidido el tipo de lenguaje que íbamos a utilizar en el proyecto, al final, nos hemos decidido usar React en el Front-End y uso de los microservicios en el Back-End.
 
 Hemos repartido esta primera semana en dos equipos, uno para realizar la documentación del proyecto y otro para comenzar con el desarrollo del mismo.
 
