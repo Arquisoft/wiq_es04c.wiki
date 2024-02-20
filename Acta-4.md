@@ -10,4 +10,6 @@ También avanzaremos el Front-End y el sistema de login del usuario.
 
 Por último arreglaremos las Issues generadas de la revisión del sprint 1 dadas por el profesor.
 
+Se arreglarán las distintas partes de la documentación que se han hablado en la reunión.
+
 
