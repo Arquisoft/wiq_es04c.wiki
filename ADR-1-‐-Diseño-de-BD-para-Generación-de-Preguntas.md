@@ -1,46 +1,45 @@
-1. Introducción
+# 1. Introducción
 
 El propósito de este documento es explicar las decisiones tomadas en el diseño de la base de datos para el sistema de generación de preguntas aleatorias. Se seleccionó MySQL como el sistema de gestión de bases de datos, y se optó por una estructura normalizada con tres tablas: Categorías, Preguntas y Respuestas.
 
-2. Elección de MySQL
+# 2. Elección de MySQL
 
 Razones:
 Madurez y Estabilidad: MySQL es conocido por su estabilidad y madurez en entornos de producción.
 Rendimiento: Es eficiente para consultas estructuradas y escalabilidad.
 Amplia Comunidad: Cuenta con una comunidad activa que proporciona soporte y recursos abundantes.
 
-3. Estructura de Tablas
-
-3.1. Tabla Categorías
+# 3. Estructura de Tablas
+## 3.1 Tabla Categorías
 
 Justificación:
 
 Permite la clasificación y organización de preguntas por categorías.
 Facilita la actualización y mantenimiento de la información relacionada con las categorías.
 
-3.2. Tabla Preguntas
+## 3.2 Tabla Preguntas
 
 Justificación:
 
 Almacena las preguntas junto con su texto y la categoría a la que pertenecen.
 Utiliza una clave foránea para mantener la integridad referencial con la tabla de Categorías.
 
-3.3. Tabla Respuestas
+## 3.3 Tabla Respuestas
 
 Justificación:
 
 Almacena las respuestas asociadas a cada pregunta, indicando cuál es la correcta.
 Utiliza una clave foránea para mantener la integridad referencial con la tabla de Preguntas.
-4. Rechazo de Otras Opciones
+# 4. Rechazo de Otras Opciones
 
-4.1. Tabla Única
+## 4.1 Tabla Única
 
 Razones del Rechazo:
 
 Redundancia de Datos: Podría llevar a redundancia y dificultar la actualización consistente de la información.
 Complejidad de Mantenimiento: Mantener la integridad de los datos podría volverse más complejo con la gestión de datos duplicados.
 
-4.2. Otras Bases de Datos (MongoDB, MariaDB)
+## 4.2 Otras Bases de Datos (MongoDB, MariaDB)
 
 Razones del Rechazo:
 
