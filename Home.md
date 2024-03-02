@@ -1,1 +1,1 @@
-Welcome to the wiq_es04c wiki!
+¡Bienvenidos a la wiki del Grupo 04c de la asignatura ASW!
